@@ -8,7 +8,12 @@
     "title": "Today",
     "active": "active",
     "total": "total",
-    "countsSeparator": "/"
+    "countsSeparator": "/",
+    "appearanceLabel": "Appearance and language"
+  },
+  "theme": {
+    "toLight": "Light",
+    "toDark": "Dark"
   },
   "composer": {
     "label": "New task",

@@ -35,7 +35,7 @@ export function LocaleSwitcher() {
             aria-current={active ? "page" : undefined}
             className={`px-3 py-1.5 text-[10px] font-medium uppercase tracking-[0.2em] transition-colors ${
               index > 0 ? "border-l border-ink" : ""
-            } ${active ? "bg-accent text-ink" : "text-ink/60 hover:bg-black/4"}`}
+            } ${active ? "bg-accent text-ink" : "text-ink/60 hover:bg-line-subtle/40"}`}
           >
             {labels[loc]}
           </Link>

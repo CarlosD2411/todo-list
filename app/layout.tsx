@@ -1,6 +1,7 @@
+import { ThemeProvider } from "@/components/theme-provider";
+import { defaultLocale } from "@/lib/i18n-config";
 import { Space_Grotesk } from "next/font/google";
 import { headers } from "next/headers";
-import { defaultLocale } from "@/lib/i18n-config";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -17,12 +18,11 @@ export default async function RootLayout({
   const locale = headersList.get("x-next-locale") ?? defaultLocale;
 
   return (
-    <html
-      lang={locale}
-      className={`${spaceGrotesk.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col font-sans text-ink bg-surface">
-        {children}
+    <html lang={locale} suppressHydrationWarning>
+      <body
+        className={`${spaceGrotesk.variable} flex min-h-full flex-col bg-surface font-sans text-ink antialiased`}
+      >
+        <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
   );

@@ -2,6 +2,7 @@
 
 import { useI18n } from "@/components/i18n-provider";
 import { LocaleSwitcher } from "@/components/locale-switcher";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 type TodoHeaderProps = {
   activeCount: number;
@@ -32,7 +33,14 @@ export function TodoHeader({ activeCount, totalCount }: TodoHeaderProps) {
             <span className="mx-2 text-muted">{t("header.countsSeparator")}</span>
             {totalCount} {t("header.total")}
           </p>
-          <LocaleSwitcher />
+          <div
+            className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center"
+            role="group"
+            aria-label={t("header.appearanceLabel")}
+          >
+            <ThemeToggle />
+            <LocaleSwitcher />
+          </div>
         </div>
       </div>
       <div className="h-px w-full bg-ink" />

@@ -8,7 +8,12 @@
     "title": "Hoy",
     "active": "activas",
     "total": "total",
-    "countsSeparator": "/"
+    "countsSeparator": "/",
+    "appearanceLabel": "Apariencia e idioma"
+  },
+  "theme": {
+    "toLight": "Claro",
+    "toDark": "Oscuro"
   },
   "composer": {
     "label": "Nueva tarea",

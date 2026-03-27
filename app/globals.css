@@ -1,11 +1,27 @@
 @import "tailwindcss";
 
+html {
+  height: 100%;
+}
+
 :root {
+  color-scheme: light;
   --surface: #ffffff;
   --ink: #000000;
   --muted: #d3d3d3;
   --accent: #f5e942;
   --line-subtle: rgba(0, 0, 0, 0.08);
+  --background: var(--surface);
+  --foreground: var(--ink);
+}
+
+.dark {
+  color-scheme: dark;
+  --surface: #0c0c0c;
+  --ink: #f2f2f2;
+  --muted: #4a4a4a;
+  --accent: #e8de3a;
+  --line-subtle: rgba(255, 255, 255, 0.09);
   --background: var(--surface);
   --foreground: var(--ink);
 }

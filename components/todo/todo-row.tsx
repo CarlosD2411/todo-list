@@ -99,7 +99,7 @@ export function TodoRow({ todo, onToggle, onRemove, onRename }: TodoRowProps) {
       <button
         type="button"
         onClick={() => onRemove(todo.id)}
-        className="shrink-0 border-l border-ink/20 px-4 text-xs font-medium uppercase tracking-wider text-ink/50 transition-colors hover:bg-black/4 hover:text-ink"
+        className="shrink-0 border-l border-ink/20 px-4 text-xs font-medium uppercase tracking-wider text-ink/50 transition-colors hover:bg-line-subtle/40 hover:text-ink"
         aria-label={t("row.removeAriaLabel", { title: todo.title })}
       >
         {t("row.remove")}
