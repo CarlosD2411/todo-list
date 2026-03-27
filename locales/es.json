@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Tareas",
+    "description": "Lista de tareas minimalista con diseño inspirado en Polestar."
+  },
+  "header": {
+    "kicker": "Sistema de tareas",
+    "title": "Hoy",
+    "active": "activas",
+    "total": "total",
+    "countsSeparator": "/"
+  },
+  "composer": {
+    "label": "Nueva tarea",
+    "placeholder": "Describe qué hay que hacer...",
+    "add": "Añadir"
+  },
+  "filters": {
+    "ariaLabel": "Filtrar tareas",
+    "all": "Todas",
+    "active": "Activas",
+    "done": "Hechas"
+  },
+  "list": {
+    "panelAriaLabel": "Tareas: {label}",
+    "empty": "No hay tareas en esta vista. Añade una arriba o cambia el filtro.",
+    "filterLabels": {
+      "all": "todas las tareas",
+      "active": "tareas activas",
+      "completed": "tareas completadas"
+    }
+  },
+  "footer": {
+    "storageNote": "Almacenamiento local · Solo en este dispositivo",
+    "clearCompleted": "Borrar completadas ({count})"
+  },
+  "row": {
+    "markActive": "Marcar «{title}» como activa",
+    "markCompleted": "Marcar «{title}» como completada",
+    "editAriaLabel": "Editar título de la tarea",
+    "remove": "Eliminar",
+    "removeAriaLabel": "Eliminar {title}"
+  },
+  "locale": {
+    "switchToEn": "EN",
+    "switchToEs": "ES",
+    "switchLabel": "Idioma"
+  }
+}

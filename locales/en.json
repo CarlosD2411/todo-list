@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Tasks",
+    "description": "A minimal task list with Polestar-inspired layout."
+  },
+  "header": {
+    "kicker": "Task system",
+    "title": "Today",
+    "active": "active",
+    "total": "total",
+    "countsSeparator": "/"
+  },
+  "composer": {
+    "label": "New task",
+    "placeholder": "Describe what to do...",
+    "add": "Add"
+  },
+  "filters": {
+    "ariaLabel": "Filter tasks",
+    "all": "All",
+    "active": "Active",
+    "done": "Done"
+  },
+  "list": {
+    "panelAriaLabel": "Tasks: {label}",
+    "empty": "No tasks in this view. Add one above or switch filters.",
+    "filterLabels": {
+      "all": "all tasks",
+      "active": "active tasks",
+      "completed": "completed tasks"
+    }
+  },
+  "footer": {
+    "storageNote": "Local storage · This device only",
+    "clearCompleted": "Clear completed ({count})"
+  },
+  "row": {
+    "markActive": "Mark \"{title}\" as active",
+    "markCompleted": "Mark \"{title}\" as completed",
+    "editAriaLabel": "Edit task title",
+    "remove": "Remove",
+    "removeAriaLabel": "Remove {title}"
+  },
+  "locale": {
+    "switchToEn": "EN",
+    "switchToEs": "ES",
+    "switchLabel": "Language"
+  }
+}
